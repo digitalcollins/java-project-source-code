@@ -45,7 +45,7 @@ pipeline{
         stage('Push Docker Image to ECR'){
             steps{
                 script{
-                    docker.withRegistry('https://418272776333.dkr.ecr.us-east-1.amazonaws.com','ecr:us-east-1:aws-credentials') {
+                    docker.withRegistry('https://644126080585.dkr.ecr.us-east-1.amazonaws.com/myapp','ecr:us-east-1:aws-credentials') {
                     app.push("latest")
                 }
                 }
